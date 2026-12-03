@@ -1,144 +1,1632 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
-<meta charset="utf-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Dreamyst Pet · 小型犬精致衣橱</title>
-<meta name="description" content="Dreamyst Pet 为小型犬设计精致礼服与日常衣橱，只做马尔济斯、西施、约克夏。第一款作品仍在工坊完成最后的调整，预约量体与定制咨询请通过微信联系。" />
-<meta name="robots" content="noindex, nofollow" />
-<meta name="theme-color" content="#FAF7F2" />
+<meta name="description" content="Dreamyst Pet 为马尔济斯、西施、约克夏打造精致礼服与日常衣橱。为它，造一场裙摆上的梦。" />
+<meta name="keywords" content="Dreamyst Pet,小型犬衣橱,马尔济斯,西施,约克夏,宠物礼服,手工打版" />
+<link rel="canonical" href="https://dreamystpet.cn/" />
 <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
-
+<meta name="theme-color" content="#FAF7F2" />
 <meta property="og:type" content="website" />
-<meta property="og:site_name" content="Dreamyst Pet" />
-<meta property="og:locale" content="zh_CN" />
 <meta property="og:title" content="Dreamyst Pet · 小型犬精致衣橱" />
-<meta property="og:description" content="为它，造一场裙摆上的梦。第一款作品仍在工坊完成最后的调整。" />
+<meta property="og:description" content="为它，造一场裙摆上的梦。首款「白色挂脖立领花苞款」工坊打样中，开放预约鉴赏。" />
 <meta property="og:url" content="https://dreamystpet.cn/" />
 <meta property="og:image" content="https://dreamystpet.cn/assets/hero.png" />
-
 <style>
-  :root{
-    --paper:#FAF7F2;
-    --pine:#2C4A47;
-    --gold:#C4A87A;
-    --ink:#1C1C1C;
-    --ink-soft:#5A5A5A;
-    --line:rgba(28,28,28,.12);
-    --serif:Georgia,"Times New Roman","Songti SC","Source Han Serif SC","SimSun",serif;
-    --sans:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",Arial,sans-serif;
+  :root {
+    --paper: #FAF7F2;
+    --paper-soft: #F3EFE7;
+    --stone: #EAE4D9;
+    --ink: #1C1C1C;
+    --ink-muted: #59554C;
+    --ink-faint: #8D877B;
+    --pine: #2C4A47;
+    --pine-deep: #1E3532;
+    --gold: #C4A87A;
+    --mist: #E8D5D0;
+    --line: rgba(28, 28, 28, 0.10);
+    --line-strong: rgba(28, 28, 28, 0.24);
+    --serif: "Cormorant Garamond", "Noto Serif SC", "Source Han Serif SC", "Songti SC", "STSong", Georgia, serif;
+    --sans: "Inter", -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+    --maxw: 1240px;
+    --ease: cubic-bezier(0.22, 1, 0.36, 1);
   }
-  *{box-sizing:border-box;margin:0;padding:0}
-  html{-webkit-text-size-adjust:100%}
-  img{max-width:100%;height:auto;display:block}
-  body{
-    background:var(--paper);color:var(--ink);
-    font-family:var(--sans);line-height:1.75;
-    -webkit-font-smoothing:antialiased;
-    display:flex;flex-direction:column;min-height:100svh;
-    overflow-x:hidden;
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; font-size: 16px; }
+  body {
+    background: var(--paper);
+    color: var(--ink);
+    font-family: var(--sans);
+    font-weight: 400;
+    line-height: 1.75;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
   }
-  .wrap{width:100%;max-width:1080px;margin:0 auto;padding:0 24px}
+  ::selection { background: var(--pine); color: var(--paper); }
+  a { color: inherit; text-decoration: none; }
+  button { font-family: inherit; cursor: pointer; }
 
-  header{border-top:1px solid var(--gold)}
-  .bar{display:flex;align-items:baseline;justify-content:space-between;gap:16px;padding:26px 0 22px;border-bottom:1px solid var(--line)}
-  .brand{font-family:var(--serif);font-size:19px;letter-spacing:.3em;color:var(--pine)}
-  .brand small{display:block;font-family:var(--sans);font-size:9px;letter-spacing:.26em;color:var(--ink-soft);margin-top:5px;text-transform:uppercase}
-  .meta{font-size:10px;letter-spacing:.22em;color:var(--ink-soft);text-transform:uppercase;white-space:nowrap}
+  .wrap { max-width: var(--maxw); margin: 0 auto; padding: 0 40px; }
+  .serif { font-family: var(--serif); }
+  .italic { font-style: italic; }
 
-  main{flex:1;display:flex;align-items:center;padding:56px 0 48px}
-  .hero{display:grid;grid-template-columns:1.12fr .88fr;gap:56px;align-items:start;width:100%}
-  .hero > *{min-width:0}
-
-  .eyebrow{font-size:10px;letter-spacing:.32em;text-transform:uppercase;color:var(--gold);margin-bottom:22px}
-  h1{font-family:var(--serif);font-size:clamp(34px,4.6vw,54px);line-height:1.18;font-weight:400;letter-spacing:.01em;color:var(--ink)}
-  h1 em{font-style:italic;color:var(--pine)}
-  .lead{margin-top:26px;font-size:14.5px;color:var(--ink-soft);max-width:34em}
-  .lead + .lead{margin-top:14px}
-  .lead b{font-weight:500;color:var(--ink)}
-
-  .card{
-    border:1px solid var(--gold);border-radius:2px;background:#FFFFFF;
-    padding:30px 28px 26px;text-align:center;
+  /* Editorial Micro Labels */
+  .kicker {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 10.5px;
+    letter-spacing: 0.32em;
+    text-transform: uppercase;
+    color: var(--pine);
+    font-weight: 500;
   }
-  .card h2{font-family:var(--serif);font-size:16px;font-weight:400;letter-spacing:.14em;color:var(--pine)}
-  .card .sub{margin-top:10px;font-size:12.5px;color:var(--ink-soft);line-height:1.7}
-  .qr{margin:20px auto 14px;width:150px;height:150px;display:block;border:1px solid var(--line);border-radius:2px}
-  .card .hint{font-size:10px;letter-spacing:.24em;text-transform:uppercase;color:var(--gold)}
-  .card .line{height:1px;background:var(--line);margin:22px 0 16px}
-  .card .sns{display:flex;align-items:center;justify-content:center;gap:12px;font-size:11px;color:var(--ink-soft);letter-spacing:.12em}
-  .card .sns img{width:52px;height:52px;border:1px solid var(--line);border-radius:2px}
-
-  footer{border-top:1px solid var(--line);padding:22px 0 30px}
-  .belief{font-family:var(--serif);font-size:13px;font-style:italic;color:var(--pine);letter-spacing:.02em}
-  .legal{margin-top:10px;font-size:11px;color:var(--ink-soft);letter-spacing:.06em;display:flex;flex-wrap:wrap;gap:6px 18px}
-
-  @media (max-width:860px){
-    .hero{grid-template-columns:1fr;gap:34px}
-    main{padding:40px 0 40px}
-    h1{font-size:clamp(30px,8.4vw,40px)}
-    .lead{font-size:14px;max-width:100%}
-    .wrap{padding:0 20px}
-    .card{padding:26px 22px 22px;max-width:100%}
-    .qr{width:140px;height:140px;margin:16px auto 12px}
-    .bar{padding:20px 0 18px}
-    .brand{font-size:16px;letter-spacing:.24em}
-    .meta{display:none}
+  .kicker::before {
+    content: "";
+    width: 24px;
+    height: 1px;
+    background: var(--gold);
   }
-  @media (prefers-reduced-motion:no-preference){
-    .hero > *{animation:rise .7s cubic-bezier(.22,.61,.36,1) both}
-    .hero > *:nth-child(2){animation-delay:.12s}
+
+  h1, h2, h3, h4 {
+    font-family: var(--serif);
+    font-weight: 500;
+    letter-spacing: 0.015em;
+    line-height: 1.15;
   }
-  @keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+
+  /* Header */
+  header {
+    position: fixed;
+    top: 0; left: 0; right: 0;
+    z-index: 60;
+    background: rgba(250, 247, 242, 0.88);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    border-bottom: 1px solid transparent;
+    transition: border-color 0.4s var(--ease), background 0.4s var(--ease);
+  }
+  header.scrolled {
+    border-bottom-color: var(--line);
+    background: rgba(250, 247, 242, 0.96);
+  }
+  .nav-bar {
+    max-width: var(--maxw);
+    margin: 0 auto;
+    padding: 20px 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    transition: padding 0.4s var(--ease);
+  }
+  header.scrolled .nav-bar { padding: 14px 40px; }
+
+  .brand-lockup {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    background: none;
+    border: none;
+    color: var(--ink);
+    text-align: left;
+  }
+  .brand-mark {
+    width: 28px;
+    height: 28px;
+    color: var(--pine);
+    flex-shrink: 0;
+  }
+  .brand-text {
+    font-family: var(--serif);
+    font-size: 21px;
+    font-weight: 500;
+    letter-spacing: 0.16em;
+    color: var(--ink);
+    white-space: nowrap;
+  }
+
+  nav.desktop-nav {
+    display: flex;
+    align-items: center;
+    gap: 36px;
+  }
+  nav.desktop-nav a {
+    font-size: 12px;
+    letter-spacing: 0.2em;
+    color: var(--ink-muted);
+    position: relative;
+    padding: 4px 0;
+    transition: color 0.3s var(--ease);
+    white-space: nowrap;
+  }
+  nav.desktop-nav a::after {
+    content: "";
+    position: absolute;
+    left: 0; bottom: 0;
+    width: 0; height: 1px;
+    background: var(--pine);
+    transition: width 0.35s var(--ease);
+  }
+  nav.desktop-nav a:hover,
+  nav.desktop-nav a.active { color: var(--ink); }
+  nav.desktop-nav a:hover::after,
+  nav.desktop-nav a.active::after { width: 100%; }
+
+  .nav-cta {
+    font-size: 11px;
+    letter-spacing: 0.24em;
+    text-transform: uppercase;
+    padding: 10px 22px;
+    border: 1px solid var(--ink);
+    background: transparent;
+    color: var(--ink);
+    transition: all 0.35s var(--ease);
+    white-space: nowrap;
+  }
+  .nav-cta:hover {
+    background: var(--pine);
+    border-color: var(--pine);
+    color: var(--paper);
+  }
+
+  .burger {
+    display: none;
+    flex-direction: column;
+    gap: 6px;
+    background: none;
+    border: none;
+    padding: 6px;
+  }
+  .burger span {
+    width: 22px;
+    height: 1px;
+    background: var(--ink);
+    transition: transform 0.3s var(--ease), opacity 0.3s;
+  }
+
+  /* Mobile Drawer */
+  .mnav {
+    position: fixed;
+    inset: 0;
+    z-index: 80;
+    background: var(--paper);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 28px;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.35s var(--ease);
+  }
+  .mnav.open { opacity: 1; pointer-events: auto; }
+  .mnav-close {
+    position: absolute;
+    top: 20px; right: 24px;
+    background: none;
+    border: none;
+    font-size: 28px;
+    color: var(--ink);
+    line-height: 1;
+    padding: 8px;
+  }
+  .mnav a {
+    font-family: var(--serif);
+    font-size: 26px;
+    letter-spacing: 0.12em;
+    color: var(--ink);
+  }
+  .mnav .nav-cta { margin-top: 12px; padding: 14px 32px; }
+
+  /* Hero — Luxury Lookbook Split */
+  .hero {
+    padding-top: 96px;
+    min-height: 92vh;
+    display: flex;
+    align-items: center;
+  }
+  .hero-grid {
+    display: grid;
+    grid-template-columns: 1.05fr 1fr;
+    gap: 72px;
+    align-items: center;
+    padding: 40px 0 72px;
+  }
+
+  /* Atelier Plate (Left Visual) */
+  .atelier-plate {
+    position: relative;
+    background: var(--paper-soft);
+    border: 1px solid var(--line);
+    padding: 36px;
+    aspect-ratio: 4 / 5;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    overflow: hidden;
+  }
+  .atelier-plate::after {
+    content: "";
+    position: absolute;
+    inset: 12px;
+    border: 1px solid rgba(196, 168, 122, 0.32);
+    pointer-events: none;
+  }
+  .plate-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 10px;
+    letter-spacing: 0.28em;
+    text-transform: uppercase;
+    color: var(--ink-muted);
+    z-index: 1;
+  }
+  .plate-art {
+    flex: 1;
+    min-height: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 16px 0;
+    z-index: 1;
+  }
+  .plate-art svg {
+    width: auto;
+    height: 100%;
+    max-width: 100%;
+    max-height: 340px;
+  }
+  .plate-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    border-top: 1px solid var(--line);
+    padding-top: 16px;
+    z-index: 1;
+    gap: 12px;
+  }
+  .plate-bottom .p-name {
+    font-family: var(--serif);
+    font-size: 17px;
+    color: var(--ink);
+  }
+  .plate-bottom .p-meta {
+    font-size: 10.5px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--pine);
+  }
+
+  /* Hero Copy (Right) */
+  .hero-copy {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .hero-title {
+    font-size: clamp(38px, 4.6vw, 66px);
+    line-height: 1.08;
+    margin: 24px 0 22px;
+    color: var(--ink);
+    letter-spacing: 0.01em;
+  }
+  .hero-title em {
+    font-style: italic;
+    color: var(--pine);
+    font-weight: 400;
+  }
+  .hero-belief {
+    font-family: var(--serif);
+    font-size: 19px;
+    color: var(--ink);
+    margin-bottom: 16px;
+    letter-spacing: 0.02em;
+    text-wrap: balance;
+  }
+  .hero-spec-val span { display: inline-block; }
+  .hero-desc {
+    font-size: 14.5px;
+    color: var(--ink-muted);
+    max-width: 44ch;
+    margin-bottom: 36px;
+    line-height: 1.85;
+  }
+  .hero-actions {
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+    margin-bottom: 44px;
+  }
+  .btn-primary {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    padding: 15px 30px;
+    background: var(--pine);
+    color: var(--paper);
+    border: 1px solid var(--pine);
+    font-size: 11.5px;
+    letter-spacing: 0.24em;
+    text-transform: uppercase;
+    transition: all 0.35s var(--ease);
+  }
+  .btn-primary:hover { background: var(--pine-deep); border-color: var(--pine-deep); }
+  .btn-ghost {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    padding: 15px 28px;
+    background: transparent;
+    color: var(--ink);
+    border: 1px solid var(--line-strong);
+    font-size: 11.5px;
+    letter-spacing: 0.24em;
+    text-transform: uppercase;
+    transition: all 0.35s var(--ease);
+  }
+  .btn-ghost:hover { border-color: var(--ink); }
+
+  .hero-specs {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    border-top: 1px solid var(--line);
+    padding-top: 22px;
+    gap: 16px;
+  }
+  .hero-spec-label {
+    font-size: 10px;
+    letter-spacing: 0.24em;
+    text-transform: uppercase;
+    color: var(--ink-faint);
+    margin-bottom: 4px;
+  }
+  .hero-spec-val {
+    font-family: var(--serif);
+    font-size: 16px;
+    color: var(--ink);
+  }
+
+  /* Section Rhythm */
+  section.block { padding: 104px 0; border-top: 1px solid var(--line); }
+  .sec-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 32px;
+    margin-bottom: 56px;
+    flex-wrap: wrap;
+  }
+  .sec-title { font-size: clamp(30px, 3.6vw, 48px); margin-top: 14px; }
+  .sec-note { max-width: 40ch; font-size: 14px; color: var(--ink-muted); line-height: 1.8; }
+
+  /* Piece 01 — Featured Prototype Showcase */
+  .piece-grid {
+    display: grid;
+    grid-template-columns: 1fr 1.15fr;
+    gap: 64px;
+    align-items: start;
+  }
+  .piece-card {
+    background: var(--paper-soft);
+    border: 1px solid var(--line);
+    padding: 40px 36px;
+  }
+  .piece-price-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    border-bottom: 1px solid var(--line);
+    padding-bottom: 20px;
+    margin-bottom: 24px;
+  }
+  .piece-price { font-family: var(--serif); font-size: 36px; color: var(--ink); }
+  .piece-status {
+    font-size: 10.5px;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--pine);
+    border: 1px solid rgba(44, 74, 71, 0.3);
+    padding: 5px 12px;
+  }
+  .piece-dl { display: flex; flex-direction: column; gap: 14px; }
+  .piece-dl-row {
+    display: grid;
+    grid-template-columns: 96px 1fr;
+    gap: 16px;
+    font-size: 13.5px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid rgba(28, 28, 28, 0.06);
+  }
+  .piece-dl-row:last-child { border-bottom: none; padding-bottom: 0; }
+  .piece-dl-k { color: var(--ink-faint); font-size: 12px; letter-spacing: 0.08em; }
+  .piece-dl-v { color: var(--ink); }
+
+  /* Six Occasions (一衣六穿) */
+  .occasions-wrap h3 { font-size: 26px; margin-bottom: 12px; }
+  .occasions-lead { font-size: 14px; color: var(--ink-muted); margin-bottom: 28px; }
+  .occasions-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1px;
+    background: var(--line);
+    border: 1px solid var(--line);
+  }
+  .occ-item {
+    background: var(--paper);
+    padding: 22px 24px;
+    transition: background 0.3s var(--ease);
+  }
+  .occ-item:hover { background: var(--paper-soft); }
+  .occ-no {
+    font-family: var(--serif);
+    font-style: italic;
+    font-size: 13px;
+    color: var(--gold);
+    margin-bottom: 6px;
+  }
+  .occ-name { font-family: var(--serif); font-size: 19px; margin-bottom: 4px; }
+  .occ-desc { font-size: 12.5px; color: var(--ink-muted); line-height: 1.6; }
+
+  /* Three Product Lines (Placeholder Architecture) */
+  .lines-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+    margin-top: 64px;
+  }
+  .line-card {
+    border: 1px solid var(--line);
+    padding: 36px 30px;
+    background: var(--paper);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    min-height: 240px;
+    transition: border-color 0.35s var(--ease);
+  }
+  .line-card.featured {
+    background: var(--pine);
+    color: var(--paper);
+    border-color: var(--pine);
+  }
+  .line-card:hover { border-color: var(--line-strong); }
+  .line-card.featured:hover { border-color: var(--pine-deep); }
+  .line-tag {
+    font-size: 10px;
+    letter-spacing: 0.28em;
+    text-transform: uppercase;
+    opacity: 0.72;
+    margin-bottom: 14px;
+  }
+  .line-card h3 { font-size: 26px; margin-bottom: 8px; }
+  .line-price {
+    font-family: var(--serif);
+    font-style: italic;
+    font-size: 17px;
+    color: var(--gold);
+    margin-bottom: 16px;
+  }
+  .line-desc { font-size: 13.5px; opacity: 0.85; line-height: 1.75; }
+  .line-foot {
+    margin-top: 24px;
+    padding-top: 14px;
+    border-top: 1px solid rgba(128, 128, 128, 0.22);
+    font-size: 11px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    opacity: 0.85;
+  }
+
+  /* Atelier Craft — 4 Steps */
+  .craft-block { background: var(--paper-soft); }
+  .craft-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    border-top: 1px solid var(--line);
+    border-bottom: 1px solid var(--line);
+  }
+  .craft-step {
+    padding: 40px 28px;
+    border-right: 1px solid var(--line);
+    background: transparent;
+    text-align: left;
+    border-top: none;
+    border-bottom: none;
+    border-left: none;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transition: background 0.35s var(--ease);
+  }
+  .craft-step:last-child { border-right: none; }
+  .craft-step:hover, .craft-step.active { background: var(--paper); }
+  .craft-no {
+    font-family: var(--serif);
+    font-style: italic;
+    font-size: 28px;
+    color: var(--gold);
+    margin-bottom: 20px;
+  }
+  .craft-step h3 { font-size: 22px; margin-bottom: 12px; color: var(--ink); }
+  .craft-step p { font-size: 13.5px; color: var(--ink-muted); line-height: 1.75; }
+  .craft-more {
+    margin-top: 22px;
+    font-size: 10.5px;
+    letter-spacing: 0.24em;
+    text-transform: uppercase;
+    color: var(--pine);
+  }
+
+  .craft-detail-panel {
+    margin-top: 28px;
+    padding: 32px 36px;
+    background: var(--paper);
+    border: 1px solid var(--line);
+    display: grid;
+    grid-template-columns: 1fr 1.4fr;
+    gap: 36px;
+    align-items: center;
+  }
+  .craft-detail-quote {
+    font-family: var(--serif);
+    font-style: italic;
+    font-size: 20px;
+    line-height: 1.65;
+    color: var(--pine);
+    border-left: 2px solid var(--gold);
+    padding-left: 20px;
+  }
+  .craft-detail-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    font-size: 13.5px;
+    color: var(--ink-muted);
+  }
+  .craft-detail-list li strong { color: var(--ink); font-weight: 500; }
+
+  /* Breeds & Sizing */
+  .breed-tabs {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 32px;
+    flex-wrap: wrap;
+  }
+  .breed-tab {
+    padding: 11px 24px;
+    border: 1px solid var(--line-strong);
+    background: transparent;
+    color: var(--ink-muted);
+    font-size: 12.5px;
+    letter-spacing: 0.14em;
+    transition: all 0.3s var(--ease);
+  }
+  .breed-tab.active, .breed-tab:hover {
+    background: var(--pine);
+    border-color: var(--pine);
+    color: var(--paper);
+  }
+
+  .sizing-layout {
+    display: grid;
+    grid-template-columns: 290px 1fr;
+    gap: 44px;
+    align-items: start;
+  }
+  .breed-profile {
+    border: 1px solid var(--line);
+    padding: 32px 26px;
+    background: var(--paper-soft);
+  }
+  .bp-code {
+    font-family: var(--serif);
+    font-style: italic;
+    font-size: 13px;
+    color: var(--pine);
+    letter-spacing: 0.2em;
+    margin-bottom: 10px;
+  }
+  .bp-name { font-family: var(--serif); font-size: 32px; margin-bottom: 4px; }
+  .bp-en { font-family: var(--serif); font-style: italic; font-size: 16px; color: var(--ink-muted); margin-bottom: 18px; }
+  .bp-note { font-size: 13.5px; color: var(--ink-muted); line-height: 1.8; border-top: 1px solid var(--line); padding-top: 16px; margin-bottom: 18px; }
+  .bp-meta { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; border-top: 1px solid var(--line); padding-top: 16px; }
+  .bp-meta-k { font-size: 10px; letter-spacing: 0.2em; text-transform: uppercase; color: var(--ink-faint); }
+  .bp-meta-v { font-family: var(--serif); font-size: 18px; color: var(--ink); margin-top: 2px; }
+
+  .table-scroll { overflow-x: auto; }
+  table.size-tbl {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 560px;
+  }
+  table.size-tbl th, table.size-tbl td {
+    padding: 18px 14px;
+    text-align: left;
+    border-bottom: 1px solid var(--line);
+  }
+  table.size-tbl th {
+    font-size: 10.5px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--ink-faint);
+    font-weight: 500;
+    border-bottom: 1px solid var(--ink);
+  }
+  table.size-tbl td { font-size: 14px; color: var(--ink); }
+  .sz-badge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px; height: 36px;
+    background: var(--ink);
+    color: var(--paper);
+    font-family: var(--serif);
+    font-size: 17px;
+  }
+
+  /* Measure + Honest FAQ */
+  .measure-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    margin-top: 56px;
+  }
+  .measure-card {
+    border: 1px solid var(--line);
+    padding: 24px 22px;
+    background: var(--paper);
+  }
+  .measure-card .m-key {
+    font-family: var(--serif);
+    font-style: italic;
+    font-size: 20px;
+    color: var(--gold);
+    margin-bottom: 8px;
+  }
+  .measure-card h4 { font-size: 18px; margin-bottom: 8px; }
+  .measure-card p { font-size: 13px; color: var(--ink-muted); line-height: 1.7; }
+
+  .faq-list { margin-top: 48px; max-width: 860px; }
+  .faq-list details { border-top: 1px solid var(--line); padding: 20px 0; }
+  .faq-list details:last-child { border-bottom: 1px solid var(--line); }
+  .faq-list summary {
+    cursor: pointer;
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-family: var(--serif);
+    font-size: 20px;
+    color: var(--ink);
+  }
+  .faq-list summary::-webkit-details-marker { display: none; }
+  .faq-list summary span { font-family: var(--sans); font-size: 18px; color: var(--pine); }
+  .faq-list p { margin-top: 12px; font-size: 13.5px; color: var(--ink-muted); line-height: 1.85; }
+
+  /* Wardrobe & Appointment Section */
+  .wardrobe-grid {
+    display: grid;
+    grid-template-columns: 1fr 1.1fr;
+    gap: 56px;
+    align-items: start;
+  }
+  .wardrobe-info {
+    background: var(--pine);
+    color: var(--paper);
+    padding: 48px 42px;
+  }
+  .wardrobe-info .kicker { color: var(--gold); }
+  .wardrobe-info h2 { font-size: 36px; margin: 16px 0 18px; color: var(--paper); }
+  .wardrobe-info p { font-size: 14px; opacity: 0.88; line-height: 1.85; margin-bottom: 28px; }
+  .wardrobe-fields {
+    list-style: none;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px 20px;
+    border-top: 1px solid rgba(250, 247, 242, 0.18);
+    padding-top: 24px;
+    margin-bottom: 32px;
+    font-size: 13px;
+    opacity: 0.9;
+  }
+  .contact-strip {
+    border-top: 1px solid rgba(250, 247, 242, 0.18);
+    padding-top: 22px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    font-size: 13px;
+  }
+  .contact-strip strong { color: var(--gold); font-weight: 500; letter-spacing: 0.08em; }
+  .qr-row {
+    display: flex;
+    gap: 22px;
+    margin-top: 18px;
+    flex-wrap: wrap;
+  }
+  .qr-row figure { display: flex; flex-direction: column; align-items: center; gap: 8px; }
+  .qr-row img {
+    width: 96px;
+    height: 96px;
+    object-fit: contain;
+    background: #FFFFFF;
+    padding: 4px;
+    border: 1px solid var(--line);
+  }
+  .qr-row figcaption {
+    font-size: 11px;
+    letter-spacing: 0.14em;
+    color: var(--ink-muted);
+  }
+
+  /* Form */
+  .appt-form {
+    border: 1px solid var(--line);
+    padding: 44px 40px;
+    background: var(--paper-soft);
+  }
+  .appt-form h3 { font-size: 26px; margin-bottom: 8px; }
+  .appt-form .form-sub { font-size: 13.5px; color: var(--ink-muted); margin-bottom: 28px; }
+  .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-bottom: 20px; }
+  .field { display: flex; flex-direction: column; gap: 6px; margin-bottom: 18px; }
+  .form-row .field { margin-bottom: 0; }
+  .field label {
+    font-size: 11px;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--ink-muted);
+  }
+  .field input, .field select, .field textarea {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid var(--line-strong);
+    background: var(--paper);
+    color: var(--ink);
+    font-family: var(--sans);
+    font-size: 14px;
+    outline: none;
+    transition: border-color 0.25s;
+  }
+  .field input:focus, .field select:focus, .field textarea:focus {
+    border-color: var(--pine);
+  }
+  .form-submit {
+    width: 100%;
+    padding: 16px;
+    background: var(--pine);
+    color: var(--paper);
+    border: none;
+    font-size: 12px;
+    letter-spacing: 0.26em;
+    text-transform: uppercase;
+    transition: background 0.3s var(--ease);
+  }
+  .form-submit:hover { background: var(--pine-deep); }
+
+  .receipt-card {
+    display: none;
+    margin-top: 24px;
+    padding: 24px;
+    border: 1px solid var(--pine);
+    background: var(--paper);
+  }
+  .receipt-card.show { display: block; }
+  .receipt-card h4 { font-size: 20px; color: var(--pine); margin-bottom: 8px; }
+  .receipt-card pre {
+    white-space: pre-wrap;
+    font-family: var(--sans);
+    font-size: 13px;
+    color: var(--ink-muted);
+    background: var(--paper-soft);
+    padding: 14px;
+    margin: 12px 0 16px;
+    border: 1px solid var(--line);
+  }
+  .copy-btn {
+    padding: 10px 20px;
+    border: 1px solid var(--ink);
+    background: transparent;
+    color: var(--ink);
+    font-size: 11px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+  }
+  .copy-btn:hover { background: var(--ink); color: var(--paper); }
+
+  /* Footer */
+  footer {
+    background: var(--ink);
+    color: var(--paper);
+    padding: 72px 0 36px;
+  }
+  .foot-grid {
+    display: grid;
+    grid-template-columns: 1.6fr 1fr 1fr;
+    gap: 48px;
+    padding-bottom: 48px;
+    border-bottom: 1px solid rgba(250, 247, 242, 0.14);
+  }
+  .foot-brand { font-family: var(--serif); font-size: 26px; letter-spacing: 0.14em; margin-bottom: 14px; }
+  .foot-quote { font-size: 13.5px; opacity: 0.72; max-width: 34ch; line-height: 1.85; }
+  footer h4 {
+    font-family: var(--sans);
+    font-size: 10.5px;
+    letter-spacing: 0.24em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 18px;
+  }
+  footer ul { list-style: none; display: flex; flex-direction: column; gap: 10px; font-size: 13.5px; opacity: 0.85; }
+  footer ul a:hover { color: var(--gold); }
+  .foot-bottom {
+    padding-top: 26px;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+    font-size: 12px;
+    opacity: 0.6;
+  }
+
+  /* Toast */
+  .toast {
+    position: fixed;
+    bottom: 28px;
+    left: 50%;
+    transform: translateX(-50%) translateY(16px);
+    background: var(--ink);
+    color: var(--paper);
+    padding: 12px 24px;
+    font-size: 13px;
+    letter-spacing: 0.08em;
+    opacity: 0;
+    pointer-events: none;
+    transition: all 0.3s var(--ease);
+    z-index: 100;
+  }
+  .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+
+  /* Responsive */
+  @media (max-width: 960px) {
+    .wrap { padding: 0 28px; }
+    .nav-bar { padding: 16px 28px; }
+    .hero-grid { grid-template-columns: 1fr; gap: 36px; padding: 24px 0 56px; }
+    .atelier-plate { aspect-ratio: 4 / 3; max-height: none; padding: 24px; }
+    .piece-grid, .sizing-layout, .wardrobe-grid, .craft-detail-panel { grid-template-columns: 1fr; gap: 32px; }
+    .lines-grid, .craft-grid { grid-template-columns: repeat(2, 1fr); }
+    .craft-step { border-bottom: 1px solid var(--line); }
+    .measure-grid { grid-template-columns: repeat(2, 1fr); }
+    .foot-grid { grid-template-columns: 1fr 1fr; }
+  }
+
+  @media (max-width: 640px) {
+    .wrap { padding: 0 20px; }
+    .nav-bar { padding: 14px 20px; }
+    nav.desktop-nav, .nav-bar .nav-cta { display: none; }
+    .burger { display: flex; }
+    .hero { padding-top: 56px; min-height: auto; }
+    .hero-grid { gap: 22px; padding: 12px 0 32px; }
+    .atelier-plate { aspect-ratio: auto; max-height: none; padding: 18px; }
+    .plate-art { padding: 8px 0; }
+    .plate-art svg { height: 188px; max-height: none; }
+    .hero-title { font-size: 30px; margin: 12px 0; }
+    .hero-belief { font-size: 17px; }
+    .hero-specs { grid-template-columns: 1fr; gap: 12px; }
+    section.block { padding: 64px 0; }
+    .sec-header { margin-bottom: 36px; }
+    .occasions-grid, .lines-grid, .craft-grid, .measure-grid, .form-row, .wardrobe-fields, .foot-grid {
+      grid-template-columns: 1fr;
+    }
+    .craft-step { border-right: none; padding: 28px 20px; }
+    .piece-card, .appt-form, .wardrobe-info { padding: 28px 22px; }
+    .piece-dl-row { grid-template-columns: 1fr; gap: 4px; }
+  }
 </style>
 </head>
 <body>
 
-<header>
-  <div class="wrap">
-    <div class="bar">
-      <div class="brand">Dreamyst Pet<small>Small Dog Atelier</small></div>
-      <div class="meta">Hangzhou &middot; Est. 2026</div>
-    </div>
+<header id="hdr">
+  <div class="nav-bar">
+    <button class="brand-lockup" onclick="scrollToId('top')" aria-label="Dreamyst Pet 首页">
+      <svg class="brand-mark" viewBox="0 0 120 120" fill="none" aria-hidden="true">
+        <circle cx="60" cy="60" r="54" stroke="#C4A87A" stroke-width="3"/>
+        <text x="60" y="82" text-anchor="middle" font-family="Cormorant Garamond, Georgia, 'Songti SC', serif" font-size="76" fill="#2C4A47">d</text>
+        <circle cx="78" cy="40" r="4.5" fill="#C4A87A"/>
+      </svg>
+      <span class="brand-text">Dreamyst Pet</span>
+    </button>
+
+    <nav class="desktop-nav" aria-label="主导航">
+      <a href="#piece" class="nav-link">首季作品</a>
+      <a href="#atelier" class="nav-link">工坊工艺</a>
+      <a href="#sizing" class="nav-link">犬种尺码</a>
+      <a href="#wardrobe" class="nav-link">衣橱建档</a>
+    </nav>
+
+    <button class="nav-cta" onclick="scrollToId('wardrobe')">预约鉴赏</button>
+
+    <button class="burger" id="burgerBtn" aria-label="打开菜单">
+      <span></span><span></span><span></span>
+    </button>
   </div>
 </header>
 
-<main>
-  <div class="wrap">
-    <div class="hero">
+<div class="mnav" id="mnav">
+  <button class="mnav-close" id="mnavClose" aria-label="关闭菜单">&times;</button>
+  <a href="#piece" onclick="closeMobileNav()">首季作品</a>
+  <a href="#atelier" onclick="closeMobileNav()">工坊工艺</a>
+  <a href="#sizing" onclick="closeMobileNav()">犬种尺码</a>
+  <a href="#wardrobe" onclick="closeMobileNav()">衣橱建档</a>
+  <button class="nav-cta" onclick="closeMobileNav();scrollToId('wardrobe')">预约鉴赏</button>
+</div>
 
-      <div>
-        <p class="eyebrow">Coming soon</p>
-        <h1>为它，造一场<br /><em>裙摆上的梦</em></h1>
-        <p class="lead">小型犬精致衣橱。<b>只做马尔济斯、西施、约克夏。</b></p>
-        <p class="lead">第一款作品还在工坊里做最后的调整——腰线上固定的大头针还没有拆，裙摆立起来的角度也还在改。等它真正站得住，我们再把它交出去。</p>
+<main id="top">
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div class="atelier-plate" aria-label="Atelier Silhouette Plate">
+          <div class="plate-top">
+            <span>ATELIER EDITION · N° 01</span>
+            <span>PROTOTYPE</span>
+          </div>
+          <div class="plate-art">
+            <svg viewBox="0 0 280 340" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <line x1="140" y1="16" x2="140" y2="324" stroke="#C4A87A" stroke-width="0.7" stroke-dasharray="3 4"/>
+              <line x1="48" y1="156" x2="232" y2="156" stroke="#1C1C1C" stroke-opacity="0.18" stroke-width="0.8"/>
+              <!-- Stand collar & halter -->
+              <path d="M122 46h36v20c-12 4-24 4-36 0V46z" stroke="#2C4A47" stroke-width="1.3" fill="#FAF7F2"/>
+              <path d="M124 66c-12 18-16 42-14 68l30 4 30-4c2-26-2-50-14-68" stroke="#1C1C1C" stroke-width="1.2"/>
+              <!-- Horizontal bust ruching -->
+              <path d="M114 88c18 4 34 4 52 0M112 104c19 4 37 4 56 0M111 120c20 4 38 4 58 0" stroke="#C4A87A" stroke-width="0.9"/>
+              <!-- Waistline pin marks -->
+              <circle cx="110" cy="156" r="2.2" fill="#2C4A47"/>
+              <circle cx="170" cy="156" r="2.2" fill="#2C4A47"/>
+              <!-- Bud-hem skirt silhouette -->
+              <path d="M110 156c-34 38-36 96-14 134 24 12 64 12 88 0 22-38 20-96-14-134" stroke="#1C1C1C" stroke-width="1.35" fill="rgba(232,213,208,0.18)"/>
+              <path d="M118 286c14-16 30-16 44 0" stroke="#2C4A47" stroke-width="1" stroke-dasharray="2 3"/>
+              <!-- Back pearl chain hint -->
+              <circle cx="140" cy="78" r="1.8" fill="#C4A87A"/>
+              <circle cx="140" cy="94" r="1.8" fill="#C4A87A"/>
+              <circle cx="140" cy="110" r="1.8" fill="#C4A87A"/>
+              <circle cx="140" cy="126" r="1.8" fill="#C4A87A"/>
+              <circle cx="140" cy="142" r="1.8" fill="#C4A87A"/>
+              <text x="178" y="152" fill="#59554C" font-size="8.5" font-family="serif" letter-spacing="1.5">WAISTLINE · PINNED</text>
+              <text x="178" y="248" fill="#2C4A47" font-size="8.5" font-family="serif" letter-spacing="1.5">BUD SILHOUETTE</text>
+            </svg>
+          </div>
+          <div class="plate-bottom">
+            <div>
+              <div class="p-name">白色挂脖立领花苞款</div>
+              <div style="font-size:12px;color:var(--ink-muted)">Portrait 写真线 · 杭州工坊打样稿</div>
+            </div>
+            <div class="p-meta">¥880</div>
+          </div>
+        </div>
+
+        <div class="hero-copy">
+          <span class="kicker">Dreamyst Pet · Hangzhou</span>
+          <h1 class="hero-title">为它，造一场<br><em>裙摆上的梦</em>。</h1>
+          <p class="hero-belief">它不是被打扮的玩偶，它是你生活美学的一部分。</p>
+          <p class="hero-desc">
+            专注马尔济斯、西施、约克夏三种小型犬的精致衣橱。目前首款作品正在工坊做最后调校，不急于量产——等腰线与裙摆真正站得住，再交到你手里。
+          </p>
+          <div class="hero-actions">
+            <button class="btn-primary" onclick="scrollToId('piece')">品鉴首款作品</button>
+            <button class="btn-ghost" onclick="scrollToId('wardrobe')">预约建档咨询</button>
+          </div>
+          <div class="hero-specs">
+            <div>
+              <div class="hero-spec-label">专注犬种</div>
+              <div class="hero-spec-val"><span>马尔济斯</span> · <span>西施</span> · <span>约克夏</span></div>
+            </div>
+            <div>
+              <div class="hero-spec-label">当前阶段</div>
+              <div class="hero-spec-val">首款打样调校中</div>
+            </div>
+            <div>
+              <div class="hero-spec-label">沟通方式</div>
+              <div class="hero-spec-val">预约制 · 一犬一档</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PIECE 01 -->
+  <section class="block" id="piece">
+    <div class="wrap">
+      <div class="sec-header">
+        <div>
+          <span class="kicker">Atelier Preview · 01</span>
+          <h2 class="sec-title">首季作品与产品线</h2>
+        </div>
+        <p class="sec-note">
+          我们不做堆满页面的快消陈列。当前只有一款进入最后定稿阶段，其余系列均处于工坊打样，按实际进度逐一揭晓。
+        </p>
       </div>
 
-      <div class="card">
-        <h2>预约量体与定制咨询</h2>
-        <p class="sub">告诉我们它的名字、品种和体重，<br />我们先聊清楚它适合什么，再谈裙子。</p>
-        <img class="qr" src="assets/qr/qr_wechat.jpg" alt="Dreamyst Pet 微信咨询二维码" width="150" height="150" loading="lazy" />
-        <p class="hint">微信扫一扫</p>
-        <div class="line"></div>
-        <div class="sns">
-          <img src="assets/qr/qr_red.png" alt="Dreamyst Pet 小红书二维码" width="52" height="52" loading="lazy" />
-          <span>小红书</span>
+      <div class="piece-grid">
+        <div class="piece-card">
+          <div class="piece-price-row">
+            <div class="piece-price">¥880</div>
+            <span class="piece-status">工坊打样中 · 开放预约</span>
+          </div>
+          <h3 style="font-size:28px;margin-bottom:18px;">白色挂脖立领花苞款</h3>
+          <div class="piece-dl">
+            <div class="piece-dl-row">
+              <span class="piece-dl-k">所属系列</span>
+              <span class="piece-dl-v">Portrait 写真线</span>
+            </div>
+            <div class="piece-dl-row">
+              <span class="piece-dl-k">廓形结构</span>
+              <span class="piece-dl-v">无袖挂脖，3–4 公分立领包住颈部；上身横抽褶贴身，腰线以下收口成花苞。</span>
+            </div>
+            <div class="piece-dl-row">
+              <span class="piece-dl-k">动态辨识度</span>
+              <span class="piece-dl-v">站立时裙摆向内收敛，坐下或被抱起时花苞自然散开，侧面与坐姿最见轮廓。</span>
+            </div>
+            <div class="piece-dl-row">
+              <span class="piece-dl-k">色彩与细节</span>
+              <span class="piece-dl-v">暖调象牙白同色系光泽分层；颈后一串珠链沿背线垂落至腰际，银白金属件配侧面偏金花饰。</span>
+            </div>
+            <div class="piece-dl-row">
+              <span class="piece-dl-k">工坊实况</span>
+              <span class="piece-dl-v">腰线仍以大头针固定微调收口角度，成衣实拍将在定版后公布。</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="occasions-wrap">
+          <h3>一套衣裙，六个值得穿得好一点的时刻</h3>
+          <p class="occasions-lead">
+            不是因为没有衣服穿，而是这些日常与仪式，值得它以体面、安静、舒展的姿态留在你的镜头里。
+          </p>
+          <div class="occasions-grid">
+            <div class="occ-item">
+              <div class="occ-no">01</div>
+              <div class="occ-name">它的生日</div>
+              <div class="occ-desc">每年只有一次的纪念日，拍一组不需要滤镜的合照。</div>
+            </div>
+            <div class="occ-item">
+              <div class="occ-no">02</div>
+              <div class="occ-name">你的生日</div>
+              <div class="occ-desc">它一直陪在旁边，这一天也该穿得正式一点。</div>
+            </div>
+            <div class="occ-item">
+              <div class="occ-no">03</div>
+              <div class="occ-name">订婚与婚礼</div>
+              <div class="occ-desc">走进人生重要场面时，它也是被盛装邀请的家人。</div>
+            </div>
+            <div class="occ-item">
+              <div class="occ-no">04</div>
+              <div class="occ-name">主人写真</div>
+              <div class="occ-desc">同色系低饱和搭配，安静融入你的个人影像美学。</div>
+            </div>
+            <div class="occ-item">
+              <div class="occ-no">05</div>
+              <div class="occ-name">日常漫步</div>
+              <div class="occ-desc">窗边、木地板、午后公园，不夸张、不束缚的克制存在。</div>
+            </div>
+            <div class="occ-item">
+              <div class="occ-no">06</div>
+              <div class="occ-name">节日相聚</div>
+              <div class="occ-desc">新年、纪念日或搬新家，每一次穿着都不是彩排。</div>
+            </div>
+          </div>
         </div>
       </div>
 
+      <!-- Three Lines -->
+      <div class="lines-grid">
+        <div class="line-card">
+          <div>
+            <div class="line-tag">LINE 01 · EVERYDAY</div>
+            <h3>Daily Grace 日常优雅线</h3>
+            <div class="line-price">¥299 – ¥499</div>
+            <p class="line-desc">面向日常外出与居家场景，注重活动余量与轻松穿脱。</p>
+          </div>
+          <div class="line-foot">工坊打样中 · 即将开放</div>
+        </div>
+
+        <div class="line-card featured">
+          <div>
+            <div class="line-tag">LINE 02 · SIGNATURE</div>
+            <h3>Portrait 写真线</h3>
+            <div class="line-price">¥599 – ¥899</div>
+            <p class="line-desc">面向生日、写真与纪念日。首款「白色挂脖立领花苞款」¥880 正在打样收尾。</p>
+          </div>
+          <div class="line-foot">首款开放预约咨询</div>
+        </div>
+
+        <div class="line-card">
+          <div>
+            <div class="line-tag">LINE 03 · OCCASION</div>
+            <h3>Ceremony 礼服线</h3>
+            <div class="line-price">更高阶定制</div>
+            <p class="line-desc">面向订婚、婚礼等隆重场合，立体结构与手工细节更为繁复。</p>
+          </div>
+          <div class="line-foot">筹备中 · 敬请期待</div>
+        </div>
+      </div>
     </div>
-  </div>
+  </section>
+
+  <!-- ATELIER CRAFT -->
+  <section class="block craft-block" id="atelier">
+    <div class="wrap">
+      <div class="sec-header">
+        <div>
+          <span class="kicker">Craftsmanship · 工坊底线</span>
+          <h2 class="sec-title">先把双手放在细节上，再谈美</h2>
+        </div>
+        <p class="sec-note">
+          我们不堆砌晦涩的材料名词，只做小狗身体能直接感受到的四件事。点击下方任一工序查看工坊标准。
+        </p>
+      </div>
+
+      <div class="craft-grid" id="craftGrid">
+        <button class="craft-step active" data-step="0" onclick="selectCraft(0)">
+          <div>
+            <div class="craft-no">01</div>
+            <h3>手背触感初筛</h3>
+            <p>贴在人的手背上反复摩擦，有丝毫粗糙或扎感即淘汰。</p>
+          </div>
+          <span class="craft-more">查看标准 →</span>
+        </button>
+
+        <button class="craft-step" data-step="1" onclick="selectCraft(1)">
+          <div>
+            <div class="craft-no">02</div>
+            <h3>法式缝合藏线</h3>
+            <p>内里采用法式缝合（French seam），把缝份与线头藏进折边。</p>
+          </div>
+          <span class="craft-more">查看标准 →</span>
+        </button>
+
+        <button class="craft-step" data-step="2" onclick="selectCraft(2)">
+          <div>
+            <div class="craft-no">03</div>
+            <h3>三犬种独立打版</h3>
+            <p>只针对马尔济斯、西施、约克夏三种身形建立独立纸样。</p>
+          </div>
+          <span class="craft-more">查看标准 →</span>
+        </button>
+
+        <button class="craft-step" data-step="3" onclick="selectCraft(3)">
+          <div>
+            <div class="craft-no">04</div>
+            <h3>动态奔跑试穿</h3>
+            <p>站立好看不够，跑起来裙摆不绊腿、趴下腰线不勒才算过关。</p>
+          </div>
+          <span class="craft-more">查看标准 →</span>
+        </button>
+      </div>
+
+      <div class="craft-detail-panel" id="craftDetailPanel">
+        <blockquote class="craft-detail-quote" id="craftQuote"></blockquote>
+        <ul class="craft-detail-list" id="craftPoints"></ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- BREEDS & SIZING -->
+  <section class="block" id="sizing">
+    <div class="wrap">
+      <div class="sec-header">
+        <div>
+          <span class="kicker">Breeds & Sizing · 版型基准</span>
+          <h2 class="sec-title">只为三种小型犬打版</h2>
+        </div>
+        <p class="sec-note">
+          不同犬种的肩斜度、胸腔厚度与背长比例截然不同。选择你的爱犬品种，查看对应参考尺码与测量方式。
+        </p>
+      </div>
+
+      <div class="breed-tabs" id="breedTabs">
+        <button class="breed-tab active" data-breed="mal" onclick="selectBreed('mal')">马尔济斯 Maltese</button>
+        <button class="breed-tab" data-breed="shi" onclick="selectBreed('shi')">西施 Shih Tzu</button>
+        <button class="breed-tab" data-breed="yor" onclick="selectBreed('yor')">约克夏 Yorkshire</button>
+      </div>
+
+      <div class="sizing-layout">
+        <div class="breed-profile" id="breedProfile"></div>
+        <div class="table-scroll">
+          <table class="size-tbl">
+            <thead>
+              <tr>
+                <th>尺码</th>
+                <th>适用体型</th>
+                <th>背长 (cm)</th>
+                <th>胸围 (cm)</th>
+                <th>颈围 (cm)</th>
+                <th>参考体重</th>
+              </tr>
+            </thead>
+            <tbody id="sizeBody"></tbody>
+          </table>
+          <p style="font-size:12.5px;color:var(--ink-muted);margin-top:16px;">
+            手工测量允许 ±0.5 cm 误差；若介于两码之间，建议优先选大一码，或直接在下方填写三围数据预约一对一建档确认。
+          </p>
+        </div>
+      </div>
+
+      <div class="measure-grid">
+        <div class="measure-card">
+          <div class="m-key">A · Neck</div>
+          <h4>颈围</h4>
+          <p>脖子最粗处一圈，预留一指舒展余量，避免立领压迫气管。</p>
+        </div>
+        <div class="measure-card">
+          <div class="m-key">B · Chest</div>
+          <h4>胸围</h4>
+          <p>前腿后方最宽处一圈。这是决定跑跳是否松快的核心围度。</p>
+        </div>
+        <div class="measure-card">
+          <div class="m-key">C · Back</div>
+          <h4>背长</h4>
+          <p>站立状态下，从颈根到尾根的直线长度，决定裙摆落点。</p>
+        </div>
+        <div class="measure-card">
+          <div class="m-key">D · Weight</div>
+          <h4>体重</h4>
+          <p>搭配三围综合判断毛量厚度与骨架比例，长毛犬需顺毛测量。</p>
+        </div>
+      </div>
+
+      <div class="faq-list">
+        <details>
+          <summary>为什么只做马尔济斯、西施、约克夏？<span>+</span></summary>
+          <p>这三种小型犬的胸腰比、被毛垂坠感与背线弧度接近高定小礼服的理想支撑结构。把版型收敛到三个犬种，才能把每一处领口和裙摆收口做到真正贴合，而不是用松紧带凑合全犬种。</p>
+        </details>
+        <details>
+          <summary>目前首款作品什么时候可以正式下单？<span>+</span></summary>
+          <p>「白色挂脖立领花苞款」目前正在工坊做腰线与花苞收口微调。你可以先在下方完成衣橱建档与预约，定版并完成成衣实拍后，我们会按预约顺序一对一通知。</p>
+        </details>
+        <details>
+          <summary>娇嫩礼服日常如何护理与存放？<span>+</span></summary>
+          <p>建议 30°C 以下冷水轻柔手洗（不可拧绞或机洗），洗后用干毛巾按压吸去水分，于阴凉通风处平铺或宽肩衣架晾干，避免阳光直射与樟脑丸接触。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- WARDROBE & APPOINTMENT -->
+  <section class="block" id="wardrobe" style="background:var(--paper-soft);">
+    <div class="wrap">
+      <div class="wardrobe-grid">
+        <div class="wardrobe-info">
+          <span class="kicker">Dreamyst Pet Wardrobe</span>
+          <h2>为它建立专属衣橱档案</h2>
+          <p>
+            我们不设充值会员或积分等级。每一只来到 Dreamyst Pet 的小狗，都会拥有一份独立的版型与尺寸档案——下一次挑选新裙子时，我们只需要告诉你：「上次那条的背长刚好，这件建议裙摆收短 1.5 cm 会更利落。」
+          </p>
+          <ul class="wardrobe-fields">
+            <li>· 爱宠名字与犬种</li>
+            <li>· 年龄与当前体重</li>
+            <li>· 胸围 / 颈围 / 背长</li>
+            <li>· 适配版型与微调记录</li>
+            <li>· 过往穿着偏好色</li>
+            <li>· 重要纪念日备注</li>
+          </ul>
+          <div class="contact-strip">
+            <div>微信号：<strong>DreamystPet</strong></div>
+            <div>小红书：<strong>@裙摆上的梦</strong>（店铺筹备中）</div>
+            <div>服务原则：不催单、不群发，按犬种与三围一对一沟通</div>
+            <div class="qr-row">
+              <figure>
+                <img src="assets/qr/qr_wechat.jpg" alt="Dreamyst Pet 微信咨询二维码" width="96" height="96" />
+                <figcaption>微信咨询</figcaption>
+              </figure>
+              <figure>
+                <img src="assets/qr/qr_red.png" alt="Dreamyst Pet 小红书二维码" width="96" height="96" />
+                <figcaption>小红书</figcaption>
+              </figure>
+            </div>
+          </div>
+        </div>
+
+        <form class="appt-form" id="apptForm" onsubmit="handleSubmit(event)">
+          <h3>预约鉴赏与建档</h3>
+          <p class="form-sub">留下基础信息，生成专属预约档案卡；复制发送至微信 <strong>DreamystPet</strong> 即可完成登记。</p>
+
+          <div class="form-row">
+            <div class="field">
+              <label for="fOwner">你的称呼 *</label>
+              <input id="fOwner" type="text" required placeholder="例如：林小姐" />
+            </div>
+            <div class="field">
+              <label for="fDog">爱宠名字 *</label>
+              <input id="fDog" type="text" required placeholder="例如：年糕" />
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="field">
+              <label for="fBreed">犬种 *</label>
+              <select id="fBreed" required>
+                <option value="马尔济斯">马尔济斯 Maltese</option>
+                <option value="西施">西施 Shih Tzu</option>
+                <option value="约克夏">约克夏 Yorkshire</option>
+                <option value="其他小型犬（比熊/贵宾等咨询）">其他小型犬（扩展咨询）</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="fOccasion">预计穿着场景</label>
+              <select id="fOccasion">
+                <option value="爱宠生日 / 主人生日">爱宠生日 / 主人生日</option>
+                <option value="主人写真 / 情侣合影">主人写真 / 情侣合影</option>
+                <option value="订婚 / 婚礼仪式">订婚 / 婚礼仪式</option>
+                <option value="日常漫步 / 节日相聚">日常漫步 / 节日相聚</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="field">
+              <label for="fMeasure">胸围 / 背长 / 体重（选填）</label>
+              <input id="fMeasure" type="text" placeholder="例如：胸围32cm / 背长23cm / 2.8kg" />
+            </div>
+            <div class="field">
+              <label for="fWechat">你的微信号（选填）</label>
+              <input id="fWechat" type="text" placeholder="方便核对档案" />
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="fNote">补充说明（选填）</label>
+            <textarea id="fNote" rows="2" placeholder="例如：希望预约白色挂脖立领花苞款（¥880）首批通知，或毛发较厚想确认码数"></textarea>
+          </div>
+
+          <button type="submit" class="form-submit">生成预约建档卡</button>
+
+          <div class="receipt-card" id="receiptCard">
+            <h4>已生成专属预约档案</h4>
+            <p style="font-size:13px;color:var(--ink-muted);">当前站点为纯展示版本，请复制下方档案摘要发送至微信 <strong>DreamystPet</strong>：</p>
+            <pre id="receiptText"></pre>
+            <button type="button" class="copy-btn" onclick="copyReceipt()">复制预约信息</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
 </main>
 
 <footer>
   <div class="wrap">
-    <p class="belief">它不是被打扮的玩偶，它是你生活美学的一部分。</p>
-    <div class="legal">
-      <span>杭州梦之力宠物用品有限公司</span>
-      <span>&copy; 2026 Dreamyst Pet</span>
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand">Dreamyst Pet</div>
+        <p class="foot-quote">
+          「仪式感是君所需也，爱宠更甚，它值得华丽的穿着。」<br>
+          每一次穿着都不是彩排。杭州梦之力宠物用品有限公司。
+        </p>
+      </div>
+      <div>
+        <h4>导航 · Directory</h4>
+        <ul>
+          <li><a href="#piece">首季作品</a></li>
+          <li><a href="#atelier">工坊工艺</a></li>
+          <li><a href="#sizing">犬种尺码</a></li>
+          <li><a href="#wardrobe">衣橱建档</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>预约联系 · Atelier</h4>
+        <ul>
+          <li>微信：DreamystPet</li>
+          <li>小红书：@裙摆上的梦</li>
+          <li>域名：dreamystpet.cn</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>&copy; 2026 Dreamyst Pet · 为它，造一场裙摆上的梦。</span>
+      <span>杭州工坊 · 预约制小批量打版</span>
     </div>
   </div>
 </footer>
 
+<div class="toast" id="toast"></div>
+
+<script>
+  var craftDetails = [
+    {
+      quote: "「连人的手都觉得粗的东西，不够温柔，配不上一只小狗。」",
+      points: [
+        "<strong>手背初筛：</strong>所有贴身接触部位的材料，先以手背内侧反复摩擦确认顺滑度，出现任何毛刺感直接淘汰。",
+        "<strong>无刺激底线：</strong>我们不罗列晦涩参数，以“小狗趴下后安静放松”为最终体感标准。"
+      ]
+    },
+    {
+      quote: "「看不见的线头，看得见的温柔。表里如一，是工坊的底线。」",
+      points: [
+        "<strong>法式缝合（French seam）：</strong>将缝份完整包裹藏入折边内部，内里触肤侧平滑无毛边。",
+        "<strong>蜂蜡封固与手检：</strong>细微线头以蜂蜡封固并逐件在强光下翻面检查，杜绝刮蹭被毛或皮肤。"
+      ]
+    },
+    {
+      quote: "「衣服要顺着狗的身形长出来，不是套上去。」",
+      points: [
+        "<strong>三犬种专属纸样：</strong>仅针对马尔济斯、西施、约克夏三种身形独立打版，不与中大型犬或通用版型混用。",
+        "<strong>一犬一档：</strong>建档后记录胸围、背长与腰线落点，后续新款直接沿用或微调。"
+      ]
+    },
+    {
+      quote: "「好看的衣服跑两步就崩，不算好衣服。」",
+      points: [
+        "<strong>动静态双检：</strong>在打样阶段逐一验证站立廓形、快跑摆动与坐卧姿态。",
+        "<strong>不绊腿、不勒腰：</strong>确保白色花苞款站立时合拢挺括，坐下与抱起时裙摆自然散开。"
+      ]
+    }
+  ];
+
+  var breedData = {
+    mal: {
+      code: "BREED 01",
+      name: "马尔济斯",
+      en: "Maltese",
+      note: "奶白单层丝质长毛，骨架纤细。裙摆需轻盈垂顺、腰线收得利落，走动时如云朵轻拂。",
+      weight: "2.5 – 4.0 kg",
+      height: "20 – 25 cm",
+      sizes: [
+        { code: "XS", body: "超小体", back: "18–20", chest: "26–30", neck: "18–21", weight: "1.8–2.5 kg" },
+        { code: "S",  body: "小体",   back: "20–23", chest: "30–34", neck: "21–23", weight: "2.5–3.2 kg" },
+        { code: "M",  body: "标体",   back: "23–26", chest: "34–38", neck: "23–25", weight: "3.2–4.0 kg" }
+      ]
+    },
+    shi: {
+      code: "BREED 02",
+      name: "西施",
+      en: "Shih Tzu",
+      note: "双层长毛、身量圆润、胸腔更厚实。版型在前胸与腋下留出充分活动余量，趴卧时不堆叠不勒胸。",
+      weight: "4.5 – 7.3 kg",
+      height: "23 – 26.7 cm",
+      sizes: [
+        { code: "S", body: "幼年 / 小体", back: "22–25", chest: "34–38", neck: "25–28", weight: "4.0–5.0 kg" },
+        { code: "M", body: "标准成体",   back: "25–28", chest: "38–42", neck: "28–31", weight: "5.0–6.5 kg" },
+        { code: "L", body: "大体",       back: "28–31", chest: "42–46", neck: "31–34", weight: "6.5–7.3 kg" }
+      ]
+    },
+    yor: {
+      code: "BREED 03",
+      name: "约克夏",
+      en: "Yorkshire Terrier",
+      note: "纤长身形、背线修长。重新核算裙摆重心与后背落点，确保奔跑时不缠后腿、不拖地。",
+      weight: "1.5 – 3.2 kg",
+      height: "18 – 23 cm",
+      sizes: [
+        { code: "XS", body: "茶杯体", back: "16–18", chest: "24–28", neck: "17–20", weight: "1.5–2.0 kg" },
+        { code: "S",  body: "小体",   back: "18–21", chest: "28–32", neck: "20–23", weight: "2.0–2.7 kg" },
+        { code: "M",  body: "标体",   back: "21–24", chest: "32–36", neck: "23–26", weight: "2.7–3.2 kg" }
+      ]
+    }
+  };
+
+  function scrollToId(id) {
+    var el = document.getElementById(id);
+    if (el) el.scrollIntoView({ behavior: "smooth" });
+  }
+
+  function selectCraft(idx) {
+    var btns = document.querySelectorAll(".craft-step");
+    btns.forEach(function (b, i) { b.classList.toggle("active", i === idx); });
+    var d = craftDetails[idx];
+    if (!d) return;
+    document.getElementById("craftQuote").textContent = d.quote;
+    document.getElementById("craftPoints").innerHTML = d.points.map(function (p) {
+      return "<li>" + p + "</li>";
+    }).join("");
+  }
+
+  function selectBreed(key) {
+    document.querySelectorAll(".breed-tab").forEach(function (t) {
+      t.classList.toggle("active", t.dataset.breed === key);
+    });
+    var d = breedData[key];
+    if (!d) return;
+    document.getElementById("breedProfile").innerHTML =
+      '<div class="bp-code">' + d.code + '</div>' +
+      '<div class="bp-name">' + d.name + '</div>' +
+      '<div class="bp-en">' + d.en + '</div>' +
+      '<p class="bp-note">' + d.note + '</p>' +
+      '<div class="bp-meta">' +
+        '<div><div class="bp-meta-k">参考体重</div><div class="bp-meta-v">' + d.weight + '</div></div>' +
+        '<div><div class="bp-meta-k">参考肩高</div><div class="bp-meta-v">' + d.height + '</div></div>' +
+      '</div>';
+
+    document.getElementById("sizeBody").innerHTML = d.sizes.map(function (s) {
+      return '<tr>' +
+        '<td><span class="sz-badge">' + s.code + '</span></td>' +
+        '<td>' + s.body + '</td>' +
+        '<td>' + s.back + '</td>' +
+        '<td>' + s.chest + '</td>' +
+        '<td>' + s.neck + '</td>' +
+        '<td>' + s.weight + '</td>' +
+      '</tr>';
+    }).join("");
+  }
+
+  function handleSubmit(e) {
+    e.preventDefault();
+    var owner = document.getElementById("fOwner").value.trim();
+    var dog = document.getElementById("fDog").value.trim();
+    var breed = document.getElementById("fBreed").value;
+    var occasion = document.getElementById("fOccasion").value;
+    var measure = document.getElementById("fMeasure").value.trim() || "待量体确认";
+    var wechat = document.getElementById("fWechat").value.trim() || "未填写";
+    var note = document.getElementById("fNote").value.trim() || "无";
+
+    var summary = [
+      "【Dreamyst Pet 预约建档】",
+      "主人称呼：" + owner,
+      "爱宠名字：" + dog + "（" + breed + "）",
+      "穿着场景：" + occasion,
+      "三围参考：" + measure,
+      "微信号：" + wechat,
+      "补充说明：" + note
+    ].join("\n");
+
+    document.getElementById("receiptText").textContent = summary;
+    document.getElementById("receiptCard").classList.add("show");
+    showToast("预约档案卡已生成");
+  }
+
+  function copyReceipt() {
+    var text = document.getElementById("receiptText").textContent;
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(function () {
+        showToast("已复制到剪贴板");
+      }).catch(function () {
+        fallbackCopy(text);
+      });
+    } else {
+      fallbackCopy(text);
+    }
+  }
+
+  function fallbackCopy(text) {
+    var ta = document.createElement("textarea");
+    ta.value = text;
+    ta.style.position = "fixed";
+    ta.style.opacity = "0";
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand("copy"); showToast("已复制到剪贴板"); }
+    catch (err) { showToast("请长按上方文字手动复制"); }
+    document.body.removeChild(ta);
+  }
+
+  function showToast(msg) {
+    var t = document.getElementById("toast");
+    t.textContent = msg;
+    t.classList.add("show");
+    setTimeout(function () { t.classList.remove("show"); }, 2400);
+  }
+
+  function closeMobileNav() {
+    document.getElementById("mnav").classList.remove("open");
+  }
+
+  document.getElementById("burgerBtn").addEventListener("click", function () {
+    document.getElementById("mnav").classList.add("open");
+  });
+  document.getElementById("mnavClose").addEventListener("click", closeMobileNav);
+
+  window.addEventListener("scroll", function () {
+    document.getElementById("hdr").classList.toggle("scrolled", window.scrollY > 36);
+  });
+
+  selectCraft(0);
+  selectBreed("mal");
+</script>
 </body>
 </html>
