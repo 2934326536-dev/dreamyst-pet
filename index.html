@@ -220,6 +220,7 @@
     background: var(--stone);
     border: 1px solid var(--line);
   }
+  .hero-pic, .craft-pic { display: block; width: 100%; }
   .photo-caption {
     display: flex;
     justify-content: space-between;
@@ -828,13 +829,16 @@
     <div class="wrap">
       <div class="hero-grid">
         <div class="hero-frame">
-          <img
-            class="hero-photo"
-            src="assets/images/hero-maltese.webp"
-            alt="Dreamyst Pet 小型犬高定衣橱概念氛围图"
-            width="1200" height="1600"
-            fetchpriority="high" decoding="async"
-          />
+          <picture class="hero-pic">
+            <source srcset="assets/images/hero-maltese.webp?v=20261203" type="image/webp" />
+            <img
+              class="hero-photo"
+              src="assets/images/hero-maltese.jpg?v=20261203"
+              alt="Dreamyst Pet 小型犬高定衣橱概念氛围图"
+              width="1200" height="1600"
+              fetchpriority="high"
+            />
+          </picture>
           <div class="photo-caption">
             <span>ATELIER MOOD · 概念氛围示意</span>
             <span>首款打样收尾中</span>
@@ -961,13 +965,16 @@
 
       <div class="craft-split">
         <div>
-          <img
-            class="craft-photo"
-            src="assets/images/atelier-still.webp"
-            alt="Dreamyst Pet 杭州工坊工艺氛围"
-            width="1600" height="1200"
-            loading="lazy" decoding="async"
-          />
+          <picture class="craft-pic">
+            <source srcset="assets/images/atelier-still.webp?v=20261203" type="image/webp" />
+            <img
+              class="craft-photo"
+              src="assets/images/atelier-still.jpg?v=20261203"
+              alt="Dreamyst Pet 杭州工坊工艺氛围"
+              width="1600" height="1200"
+              loading="lazy"
+            />
+          </picture>
           <div class="photo-caption">
             <span>ATELIER WORKBENCH · 工坊氛围示意</span>
             <span>杭州 · 2026</span>
@@ -1113,11 +1120,11 @@
             <div>服务原则：不催单、不群发，按犬种与三围一对一沟通</div>
             <div class="qr-row">
               <figure>
-                <img src="assets/qr/qr_wechat.jpg" alt="Dreamyst Pet 微信咨询二维码" width="92" height="92" />
+                <img src="assets/qr/qr_wechat.jpg?v=20261203" alt="Dreamyst Pet 微信咨询二维码" width="92" height="92" />
                 <figcaption>微信咨询</figcaption>
               </figure>
               <figure>
-                <img src="assets/qr/qr_red.png" alt="Dreamyst Pet 小红书二维码" width="92" height="92" />
+                <img src="assets/qr/qr_red.png?v=20261203" alt="Dreamyst Pet 小红书二维码" width="92" height="92" />
                 <figcaption>小红书</figcaption>
               </figure>
             </div>
