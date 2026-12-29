@@ -244,6 +244,7 @@
     color: var(--pine);
     font-weight: 400;
   }
+  .m-br { display: none; }
   .hero-belief {
     font-family: var(--serif);
     font-size: 20px;
@@ -337,20 +338,6 @@
     gap: 8px;
     margin: 20px 0 22px;
     flex-wrap: wrap;
-  }
-  .p-tab {
-    padding: 8px 16px;
-    font-size: 12px;
-    letter-spacing: 0.12em;
-    background: transparent;
-    border: 1px solid var(--line-strong);
-    color: var(--ink-muted);
-    transition: all 0.25s;
-  }
-  .p-tab.active, .p-tab:hover {
-    background: var(--ink);
-    border-color: var(--ink);
-    color: var(--paper);
   }
   .piece-tab-body {
     min-height: 112px;
@@ -811,11 +798,45 @@
     .craft-pic { max-width: 100%; }
     .hero-title { font-size: 33px; margin: 10px 0 8px; }
     .hero-belief { font-size: 17px; margin-bottom: 10px; }
+    .m-br { display: inline; }
     .hero-lead { font-size: 14.5px; line-height: 1.72; }
     .hero-actions { margin-top: 18px; }
     section.block { padding: 64px 0; }
     .lines-grid, .form-row, .wardrobe-fields, .measure-mini, .foot-grid { grid-template-columns: 1fr; }
     .piece-card, .occasion-stage, .appt-form, .wardrobe-info { padding: 26px 20px; }
+  }
+
+  /* 首季三款 */
+  .sec-belief {
+    font-family: var(--serif); font-size: 17px; color: var(--pine);
+    margin-top: 10px; line-height: 1.7;
+  }
+  .pieces-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; margin: 28px 0 56px; }
+  .piece-card { background: var(--paper-soft); border: 1px solid var(--line); display: flex; flex-direction: column; }
+  .piece-shot { aspect-ratio: 3 / 4; width: 100%; position: relative; overflow: hidden; flex-shrink: 0; }
+  .piece-shot[data-tone="rose"]  { background: linear-gradient(160deg, #F3E4DE 0%, #E8D5D0 100%); }
+  .piece-shot[data-tone="sage"]  { background: linear-gradient(160deg, #E2ECE8 0%, #B8C5B2 100%); }
+  .piece-shot[data-tone="ivory"] { background: linear-gradient(160deg, #FBF8F3 0%, #EAE4D9 100%); }
+  .piece-shot::after {
+    content: "实拍图筹备中"; position: absolute; left: 0; right: 0; bottom: 16px;
+    text-align: center; font-size: 11px; letter-spacing: 0.22em; color: rgba(28,28,28,0.34);
+  }
+  .piece-body { padding: 22px 24px 24px; display: flex; flex-direction: column; gap: 8px; flex: 1; }
+  .piece-body h3 { font-family: var(--serif); font-size: 24px; }
+  .piece-scene { font-size: 11px; letter-spacing: 0.22em; color: var(--gold); }
+  .piece-spec { font-size: 13px; line-height: 1.85; color: var(--ink-muted); }
+  .piece-foot { margin-top: auto; padding-top: 14px; border-top: 1px solid var(--line); }
+  .piece-price { font-family: var(--serif); font-size: 26px; color: var(--pine); }
+  .appt-card { border: 1px solid var(--line); background: var(--paper-soft); padding: 40px 36px; }
+  .appt-card h3 { font-family: var(--serif); font-size: 26px; color: var(--pine); }
+  .appt-card .form-sub { font-size: 13.5px; line-height: 1.85; color: var(--ink-muted); margin: 14px 0 20px; }
+  .appt-list { list-style: none; display: flex; flex-direction: column; gap: 10px; font-size: 13px; color: var(--ink-muted); margin-bottom: 22px; }
+  .appt-note { font-size: 12px; color: var(--ink-faint); line-height: 1.8; padding-top: 16px; border-top: 1px solid var(--line); margin-bottom: 20px; }
+  .appt-cta { display: flex; gap: 12px; flex-wrap: wrap; }
+  .appt-cta .btn-primary, .appt-cta .btn-ghost { padding: 11px 20px; font-size: 12px; letter-spacing: 0.14em; }
+  @media (max-width: 960px) {
+    .pieces-grid { grid-template-columns: 1fr; gap: 24px; }
+    .piece-card { max-width: 520px; margin: 0 auto; width: 100%; }
   }
 </style>
 </head>
@@ -864,26 +885,26 @@
             <img
               class="hero-photo"
               src="assets/images/hero-maltese.jpg?v=20261203"
-              alt="Dreamyst Pet 小型犬高定衣橱概念氛围图"
+              alt="Dreamyst Pet 小型犬高定礼服概念氛围图"
               width="1200" height="1600"
               fetchpriority="high"
             />
           </picture>
           <div class="photo-caption">
             <span>ATELIER MOOD · 概念氛围示意</span>
-            <span>首款打样收尾中</span>
+            <span>首发三款已就绪</span>
           </div>
         </div>
 
         <div class="hero-copy">
           <span class="kicker">Dreamyst Pet · Hangzhou</span>
           <h1 class="hero-title">为它，造一场<br><em>裙摆上的梦</em>。</h1>
-          <p class="hero-belief">它不是被打扮的玩偶，它是你生活美学的一部分。</p>
+          <p class="hero-belief">它不是被打扮的玩偶，<br class="m-br">它是你生活美学的一部分。</p>
           <p class="hero-desc">
-            专注小型犬高定礼服——马尔济斯、约克夏、西施。首款作品仍在工坊微调腰线——等裙摆真正站得住，再交到你手里。
+            专注小型犬高定礼服——马尔济斯、约克夏、西施。首发三款已就绪，即将正式启幕。
           </p>
           <div class="hero-actions">
-            <button class="btn-primary" onclick="scrollToId('piece')">品鉴首款作品</button>
+            <button class="btn-primary" onclick="scrollToId('piece')">品鉴三款礼服</button>
             <button class="btn-ghost" onclick="scrollToId('wardrobe')">预约建档咨询</button>
           </div>
         </div>
@@ -896,87 +917,63 @@
     <div class="wrap">
       <div class="sec-header">
         <div>
-          <span class="kicker">Atelier Edition · N° 01</span>
-          <h2 class="sec-title">首季作品与产品线</h2>
+          <span class="kicker">Atelier Edition · 首季三款</span>
+          <h2 class="sec-title">三款礼服</h2>
         </div>
-        <p class="sec-note">当前仅一款进入最后定版，其余系列均在打样中，按实际进度逐一揭晓。</p>
-      </div>
-
-      <div class="piece-grid">
-        <div class="piece-card">
-          <div>
-            <div class="piece-top">
-              <div class="piece-price">¥880</div>
-              <span class="piece-status">打样中 · 开放预约</span>
-            </div>
-            <h3 style="font-size:28px;">白色挂脖立领花苞款</h3>
-            <p style="font-size:13px;color:var(--ink-faint);margin-top:4px;">Portrait 写真线 · 首季唯一确认款</p>
-
-            <div class="piece-tabs">
-              <button class="p-tab active" onclick="selectPieceTab(0, this)">廓形结构</button>
-              <button class="p-tab" onclick="selectPieceTab(1, this)">色彩与细节</button>
-              <button class="p-tab" onclick="selectPieceTab(2, this)">工坊实况</button>
-            </div>
-            <div class="piece-tab-body" id="pieceTabBody"></div>
-          </div>
-
-          <div style="margin-top:24px;padding-top:18px;border-top:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;">
-            <span style="font-size:12px;color:var(--ink-muted);">三犬种专属纸样打版</span>
-            <button class="btn-ghost" style="padding:10px 20px;" onclick="scrollToId('wardrobe')">预约通知</button>
-          </div>
-        </div>
-
-        <div class="occasion-stage">
-          <div>
-            <span class="kicker">Six Moments · 一衣六穿</span>
-            <h3 style="font-size:26px;margin-top:12px;">点击切换值得它穿得好一点的时刻</h3>
-            <div class="occ-pills" id="occPills">
-              <button class="occ-pill active" onclick="selectOccasion(0)">01 它的生日</button>
-              <button class="occ-pill" onclick="selectOccasion(1)">02 你的生日</button>
-              <button class="occ-pill" onclick="selectOccasion(2)">03 订婚与婚礼</button>
-              <button class="occ-pill" onclick="selectOccasion(3)">04 主人写真</button>
-              <button class="occ-pill" onclick="selectOccasion(4)">05 日常漫步</button>
-              <button class="occ-pill" onclick="selectOccasion(5)">06 节日相聚</button>
-            </div>
-          </div>
-
-          <div class="occ-spotlight">
-            <div class="occ-spot-num" id="occNum">MOMENT 01</div>
-            <div class="occ-spot-title" id="occTitle">它的生日</div>
-            <p class="occ-spot-desc" id="occDesc"></p>
-          </div>
+        <div>
+          <p class="sec-note">首发三款，同价 880。为秋日写真、婚礼、生日这三种值得它穿得郑重一点的日子。</p>
+          <p class="sec-belief">它一生穿不了十几套。每一套，都该是穿对了的那一套。</p>
         </div>
       </div>
 
-      <div class="lines-grid">
-        <div class="line-card">
-          <div>
-            <div class="line-tag">LINE 01 · EVERYDAY</div>
-            <h3>Daily Grace 日常优雅线</h3>
-            <div class="line-price">¥299 – ¥499</div>
-            <p class="line-desc">日常外出与居家场景，留足活动余量。</p>
-          </div>
-          <div class="line-foot">工坊打样中 · 即将开放</div>
-        </div>
+      <div class="pieces-grid">
 
-        <div class="line-card featured">
-          <div>
-            <div class="line-tag">LINE 02 · SIGNATURE</div>
-            <h3>Portrait 写真线</h3>
-            <div class="line-price">¥599 – ¥899</div>
-            <p class="line-desc">首款「白色挂脖立领花苞款」¥880 收尾中。</p>
+        <article class="piece-card">
+          <div class="piece-shot" data-tone="rose" role="img" aria-label="晨雾粉礼服图位，实拍图待补"></div>
+          <div class="piece-body">
+            <h3>晨雾粉</h3>
+            <p class="piece-scene">秋日写真</p>
+            <p class="piece-spec">无袖礼服背心 · 背中大蝴蝶结（水晶结心 / 珍珠放射链）· 圆摆拖裙（竖珍珠链 / 钻链滚边）</p>
+            <div class="piece-foot"><span class="piece-price">¥880</span></div>
           </div>
-          <div class="line-foot">首款开放预约咨询</div>
-        </div>
+        </article>
 
-        <div class="line-card">
-          <div>
-            <div class="line-tag">LINE 03 · OCCASION</div>
-            <h3>Ceremony 礼服线</h3>
-            <div class="line-price">更高阶定制</div>
-            <p class="line-desc">订婚、婚礼等仪式场合，手工细节更繁复。</p>
+        <article class="piece-card">
+          <div class="piece-shot" data-tone="sage" role="img" aria-label="冰青雾绿礼服图位，实拍图待补"></div>
+          <div class="piece-body">
+            <h3>冰青雾绿</h3>
+            <p class="piece-scene">婚礼</p>
+            <p class="piece-spec">大披领（珠边）· 斜襟 · 背中蝴蝶结 · A 字裙（竖珠链 / 珠边）</p>
+            <div class="piece-foot"><span class="piece-price">¥880</span></div>
           </div>
-          <div class="line-foot">筹备中 · 敬请期待</div>
+        </article>
+
+        <article class="piece-card">
+          <div class="piece-shot" data-tone="ivory" role="img" aria-label="雪霜白礼服图位，实拍图待补"></div>
+          <div class="piece-body">
+            <h3>雪霜白</h3>
+            <p class="piece-scene">生日</p>
+            <p class="piece-spec">珍珠项链高领 · 横向抽褶上衣（雪花钻针 ×6）· 珍珠腰带 · 抽褶蓬裙</p>
+            <div class="piece-foot"><span class="piece-price">¥880</span></div>
+          </div>
+        </article>
+
+      </div>
+
+      <div class="occasion-stage">
+        <div>
+          <span class="kicker">Three Moments · 三个日子</span>
+          <h3 style="font-size:26px;margin-top:12px;">点击切换值得它穿得好一点的时刻</h3>
+          <div class="occ-pills" id="occPills">
+            <button class="occ-pill active" onclick="selectOccasion(0)">01 秋日写真</button>
+            <button class="occ-pill" onclick="selectOccasion(1)">02 婚礼</button>
+            <button class="occ-pill" onclick="selectOccasion(2)">03 生日</button>
+          </div>
+        </div>
+        <div class="occ-spotlight">
+          <div class="occ-spot-num" id="occNum">MOMENT 01</div>
+          <div class="occ-spot-title" id="occTitle">秋日写真</div>
+          <p class="occ-spot-desc" id="occDesc"></p>
         </div>
       </div>
     </div>
@@ -1161,66 +1158,20 @@
           </div>
         </div>
 
-        <form class="appt-form" id="apptForm" onsubmit="handleSubmit(event)">
+        <div class="appt-card">
           <h3>预约鉴赏与建档</h3>
-          <p class="form-sub">填写后生成专属预约档案卡，复制发送至微信 <strong>DreamystPet</strong> 即可完成登记。</p>
-
-          <div class="form-row">
-            <div class="field">
-              <label for="fOwner">你的称呼 *</label>
-              <input id="fOwner" type="text" required placeholder="例如：林小姐" />
-            </div>
-            <div class="field">
-              <label for="fDog">爱宠名字 *</label>
-              <input id="fDog" type="text" required placeholder="例如：年糕" />
-            </div>
+          <p class="form-sub">加微信 <strong>DreamystPet</strong>，报上爱宠名字、犬种和三围，我们为它建档。</p>
+          <ul class="appt-list">
+            <li>· 爱宠名字与犬种</li>
+            <li>· 胸围 / 颈围 / 背长</li>
+            <li>· 想为它准备的日子（秋日写真 / 婚礼 / 生日）</li>
+          </ul>
+          <p class="appt-note">本站只做展示，不收集、不保存任何信息。所有沟通都在微信里完成。</p>
+          <div class="appt-cta">
+            <button type="button" class="btn-primary" onclick="openQr(document.querySelector('.qr-row img'))">扫码加微信</button>
+            <button type="button" class="btn-ghost" onclick="scrollToId('piece')">再看三款</button>
           </div>
-
-          <div class="form-row">
-            <div class="field">
-              <label for="fBreed">犬种 *</label>
-              <select id="fBreed" required>
-                <option value="马尔济斯">马尔济斯 Maltese</option>
-                <option value="约克夏">约克夏 Yorkshire</option>
-                <option value="西施">西施 Shih Tzu</option>
-                <option value="其他小型犬（扩展咨询）">其他小型犬（扩展咨询）</option>
-              </select>
-            </div>
-            <div class="field">
-              <label for="fOccasion">预计穿着场景</label>
-              <select id="fOccasion">
-                <option value="爱宠生日 / 主人生日">爱宠生日 / 主人生日</option>
-                <option value="主人写真 / 情侣合影">主人写真 / 情侣合影</option>
-                <option value="订婚 / 婚礼仪式">订婚 / 婚礼仪式</option>
-                <option value="日常漫步 / 节日相聚">日常漫步 / 节日相聚</option>
-              </select>
-            </div>
-          </div>
-
-          <div class="form-row">
-            <div class="field">
-              <label for="fMeasure">胸围 / 背长 / 体重（选填）</label>
-              <input id="fMeasure" type="text" placeholder="如：胸围32cm / 背长23cm / 2.8kg" />
-            </div>
-            <div class="field">
-              <label for="fWechat">你的微信号（选填）</label>
-              <input id="fWechat" type="text" placeholder="方便核对档案" />
-            </div>
-          </div>
-
-          <div class="field">
-            <label for="fNote">补充说明（选填）</label>
-            <textarea id="fNote" rows="2" placeholder="例如：希望预约白色挂脖立领花苞款（¥880）首批通知"></textarea>
-          </div>
-
-          <button type="submit" class="form-submit">生成预约建档卡</button>
-
-          <div class="receipt-card" id="receiptCard">
-            <h4 style="font-size:20px;color:var(--pine);">已生成专属预约档案</h4>
-            <pre id="receiptText"></pre>
-            <button type="button" class="copy-btn" onclick="copyReceipt()">复制预约信息</button>
-          </div>
-        </form>
+        </div>
       </div>
     </div>
   </section>
@@ -1264,19 +1215,10 @@
 <div class="toast" id="toast"></div>
 
 <script>
-  var pieceTabs = [
-    "<strong>无袖挂脖立领：</strong>3–4 公分立领温柔包住颈部，上身采用横向抽褶贴合胸腔，腰线以下自然收口成花苞廓形，及腹至及臀。<br><br><strong>动态辨识度：</strong>站立时裙摆向内收敛成饱满花苞，坐下或被抱起时自然散开——侧面与坐姿最见轮廓。",
-    "<strong>暖调象牙白：</strong>以同色系光泽与阴影分层，克制而不张扬。<br><br><strong>背部细节：</strong>一条细珠链从颈后沿背线垂落至腰际；金属件以银白色为主，配侧面偏金花饰点缀。",
-    "<strong>当前工坊进度：</strong>仍处于打样收尾阶段，腰线处大头针固定微调收口角度，尚未进入量产。<br><br>成衣实拍将在定版后第一时间公布，目前开放首批预约登记。"
-  ];
-
   var occasions = [
-    { num: "MOMENT 01", title: "它的生日", desc: "每年只有一次的纪念日，拍一组不需要滤镜的安静合照。它值得拥有一件真正合身的礼服。" },
-    { num: "MOMENT 02", title: "你的生日", desc: "它一直陪在你的生活里，在你重要的这一天，它也该穿得体面、正式一点。" },
-    { num: "MOMENT 03", title: "订婚与婚礼", desc: "走进人生重要场面时，它不是旁观者，而是被盛装邀请的家人。" },
-    { num: "MOMENT 04", title: "主人写真", desc: "暖调象牙白与克制的立体轮廓，自然融入你的个人影像美学，不抢镜却足够有质感。" },
-    { num: "MOMENT 05", title: "日常漫步", desc: "窗边、木地板、午后林荫道。没有夸张装饰与束缚感，让日常散步也自带仪式。" },
-    { num: "MOMENT 06", title: "节日相聚", desc: "新年、纪念日或搬进新家——每一次穿着都不是彩排。" }
+    { num: "MOMENT 01", title: "秋日写真", desc: "暖光、落叶、安静的侧影。晨雾粉的圆摆与背中蝴蝶结，适合在镜头里留下完整轮廓。" },
+    { num: "MOMENT 02", title: "婚礼", desc: "走进人生重要场面时，它不是旁观者，而是被盛装邀请的家人。冰青雾绿的大披领与斜襟，让这一刻更郑重。" },
+    { num: "MOMENT 03", title: "生日", desc: "每年只有一次的纪念日。雪霜白的珍珠高领与抽褶蓬裙，让它在这一天里，穿得像它自己。" }
   ];
 
   var breedData = {
@@ -1317,12 +1259,6 @@
   function scrollToId(id) {
     var el = document.getElementById(id);
     if (el) el.scrollIntoView({ behavior: "smooth" });
-  }
-
-  function selectPieceTab(idx, btn) {
-    document.querySelectorAll(".p-tab").forEach(function (t) { t.classList.remove("active"); });
-    if (btn) btn.classList.add("active");
-    document.getElementById("pieceTabBody").innerHTML = pieceTabs[idx] || "";
   }
 
   function selectOccasion(idx) {
@@ -1397,54 +1333,6 @@
     renderSizeRows(match.code);
   }
 
-  function handleSubmit(e) {
-    e.preventDefault();
-    var owner = document.getElementById("fOwner").value.trim();
-    var dog = document.getElementById("fDog").value.trim();
-    var breed = document.getElementById("fBreed").value;
-    var occasion = document.getElementById("fOccasion").value;
-    var measure = document.getElementById("fMeasure").value.trim() || "待量体确认";
-    var wechat = document.getElementById("fWechat").value.trim() || "未填写";
-    var note = document.getElementById("fNote").value.trim() || "无";
-
-    var summary = [
-      "【Dreamyst Pet 预约建档】",
-      "主人称呼：" + owner,
-      "爱宠名字：" + dog + "（" + breed + "）",
-      "穿着场景：" + occasion,
-      "三围参考：" + measure,
-      "微信号：" + wechat,
-      "补充说明：" + note
-    ].join("\n");
-
-    document.getElementById("receiptText").textContent = summary;
-    document.getElementById("receiptCard").classList.add("show");
-    showToast("预约档案卡已生成");
-  }
-
-  function copyReceipt() {
-    var text = document.getElementById("receiptText").textContent;
-    if (navigator.clipboard && navigator.clipboard.writeText) {
-      navigator.clipboard.writeText(text).then(function () {
-        showToast("已复制到剪贴板");
-      }).catch(function () { fallbackCopy(text); });
-    } else {
-      fallbackCopy(text);
-    }
-  }
-
-  function fallbackCopy(text) {
-    var ta = document.createElement("textarea");
-    ta.value = text;
-    ta.style.position = "fixed";
-    ta.style.opacity = "0";
-    document.body.appendChild(ta);
-    ta.select();
-    try { document.execCommand("copy"); showToast("已复制到剪贴板"); }
-    catch (err) { showToast("请长按上方文字手动复制"); }
-    document.body.removeChild(ta);
-  }
-
   function showToast(msg) {
     var t = document.getElementById("toast");
     t.textContent = msg;
@@ -1462,7 +1350,6 @@
     document.getElementById("hdr").classList.toggle("scrolled", window.scrollY > 36);
   });
 
-  selectPieceTab(0, document.querySelector(".p-tab"));
   selectOccasion(0);
   selectBreed("mal");
   function openQr(img) {
